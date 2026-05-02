@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+
+*.csv
+*.pkl
+
+mlruns/
+
+# DVC data
+data/raw/*
+!data/raw/*.dvc
+!data/raw/.gitignore
+data/processed/*
